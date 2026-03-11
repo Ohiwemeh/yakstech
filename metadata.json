@@ -1,0 +1,9 @@
+{
+  "name": "Yakstech Inventions Limited - Corporate Web Platform",
+  "description": "A premium corporate website for Yakstech Inventions Limited featuring Sound Systems, Solar Energy, Modern Furniture, and Interior Decoration with a powerful integrated Admin CMS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
